@@ -2,6 +2,7 @@ Feature: Probar la API de PetStore
 
 
   Scenario: Crear una mascota y validarlo
+    Given url 'https://petstore.swagger.io/v2/pet'
     And header ContenType = 'application/json'
     And request
       """
